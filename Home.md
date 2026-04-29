@@ -140,3 +140,7 @@ Have ideas or feature requests?
 ---
 
 Welcome to ForgePLM 🔥
+
+---
+
+© 2026 Steam Factory LLC. Licensed under the MIT License.
